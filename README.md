@@ -7,6 +7,13 @@ Extra patches for X, made to be used alongside the official `reseam-patches` bun
 ## Patches
 
 <!-- patches:start -->
+
+### `com.twitter.android` 12.46.1-prod.01
+
+| Patch | What it does |
+|---|---|
+| Hide Explore spotlight ads | Hides the promoted spotlight at the top of Explore, which Hide ads in reseam-patches lets through. |
+
 <!-- patches:end -->
 
 ### Hide Explore spotlight ads
