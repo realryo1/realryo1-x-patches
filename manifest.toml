@@ -1,0 +1,6 @@
+[bundle]
+name = "realryo1-x-patches"
+author = "realryo1"
+description = "Extra X patches to use alongside reseam-patches"
+license = "AGPL-3.0-or-later"
+format_version = 1

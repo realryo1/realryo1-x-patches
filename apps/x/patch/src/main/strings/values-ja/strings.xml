@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hide_explore_spotlight">検索タブのスポットライト広告を隠す</string>
+    <string name="hide_explore_spotlight_description">reseam-patches の Hide ads では消えない、検索タブ最上部のプロモーション枠を隠します。</string>
+</resources>

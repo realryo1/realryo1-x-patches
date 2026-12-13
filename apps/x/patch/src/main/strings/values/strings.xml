@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hide_explore_spotlight">Hide Explore spotlight ads</string>
+    <string name="hide_explore_spotlight_description">Hides the promoted spotlight at the top of Explore, which Hide ads in reseam-patches lets through.</string>
+</resources>
