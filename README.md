@@ -18,7 +18,11 @@ Extra patches for X, made to be used alongside the official `reseam-patches` bun
 
 ### Hide Explore spotlight ads
 
-Hides the Promoted Trend Spotlight, the full-width promotion at the top of the Explore tab. `Hide ads` in `reseam-patches` does not remove it: the spotlight's `timeline_entry` row has no `promoted_metadata` (the promotion sits inside the entry data), so the official filter lets it through. This patch drops rows whose `client_event_info` names the `promoted_trend_spotlight` component, and rows with a `superhero-` entry id, which some versions use for the same unit.
+Hides the Promoted Trend Spotlight, the full-width promotion at the top of the Explore tab.
+
+<img src=".github/assets/explore-spotlight.jpg" alt="Explore without the patch (left, with the spotlight) and with it (right, without)" width="600">
+
+`Hide ads` in `reseam-patches` does not remove it: the spotlight's `timeline_entry` row has no `promoted_metadata` (the promotion sits inside the entry data), so the official filter lets it through. This patch drops rows whose `client_event_info` names the `promoted_trend_spotlight` component, and rows with a `superhero-` entry id, which some versions use for the same unit.
 
 It hooks the same `SQLiteConnection.prepare` implementations as the official timeline filter and adds its conditions after `timeline_id = ?`, so it works with `Hide ads` on or off and in either patch order.
 
